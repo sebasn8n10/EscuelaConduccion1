@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Servicios - DrivePro</title>
+
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+
+    <nav>
+        <h2>DrivePro</h2>
+        <div>
+            <button onclick="abrirModal()">Iniciar sesión</button>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <!-- Primer menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" aria-current="page" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><h6 class="dropdown-header">Servicios 1</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#renovacion">Renovación de licencia</a></li>
+                            <li><a class="dropdown-item" href="productos.html#runt">Inscripción RUNT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header">Servicios 2</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#soat">SOAT</a></li>
+                            <li><a class="dropdown-item" href="productos.html#examenes">Exámenes médicos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="productos.html">Todos los servicios</a></li>
+                        </ul>
+                    </li>
+                    <!-- Segundo menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="cursos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Cursos y precios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cursos.html">Ver cursos y precios</a></li>
+                            <li><a class="dropdown-item" href="sitios.html">Sitios de interés</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="registro.html">Registro</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="contenedor">
+
+        <h1>Nuestros cursos y servicios</h1>
+
+        <p>Aprende a conducir con instructores capacitados o gestiona tus trámites viales con nosotros.</p>
+
+        <div class="tarjetas">
+
+            <div class="card">
+                <div>
+                    <h2>Curso de automóvil</h2>
+                    <p>
+                        Aprende a conducir automóviles
+                        y conoce las normas de tránsito.
+                    </p>
+                    <p><strong>Modalidad:</strong> Teórica y práctica.</p>
+                </div>
+                <button type="button" class="boton" onclick="abrirInscripcion('Curso de Automóvil (Categoría B1)')">
+                    Inscribirme
+                </button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h2>Curso de motocicleta</h2>
+                    <p>
+                        Aprende técnicas de conducción
+                        y seguridad para motocicletas.
+                    </p>
+                    <p><strong>Modalidad:</strong> Teórica y práctica.</p>
+                </div>
+                <button type="button" class="boton" onclick="abrirInscripcion('Curso de Motocicleta (Categoría A2)')">
+                    Inscribirme
+                </button>
+            </div>
+
+            <div class="card">
+                <div>
+                    <h2>Curso de conducción defensiva</h2>
+                    <p>
+                        Aprende a prevenir accidentes
+                        y conducir responsablemente.
+                    </p>
+                    <p><strong>Modalidad:</strong> Teórica.</p>
+                </div>
+                <button type="button" class="boton" onclick="abrirInscripcion('Curso de conducción defensiva')">
+                    Inscribirme
+                </button>
+            </div>
+
+        </div>
+
+
+        <!-- SERVICIOS 1 -->
+
+        <div id="servicios-1" class="grupo-servicios">
+            <span class="badge-grupo">Servicios 1</span>
+            <h2>Trámites de Licencias y RUNT</h2>
+            <p class="text-secondary mb-4">Haz clic en cualquier servicio para ver requisitos, información detallada e inscribirte.</p>
+
+            <div class="tarjetas">
+
+                <div id="renovacion" class="card servicio-card" onclick="abrirInfoServicio('renovacion')">
+                    <div>
+                        <h3>Renovación de licencia</h3>
+                        <p>Refrenda y actualiza tu licencia de conducción de carro o moto con acompañamiento completo.</p>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="event.stopPropagation(); abrirInfoServicio('renovacion')">
+                            Ver información
+                        </button>
+                        <button type="button" class="boton" onclick="event.stopPropagation(); abrirInscripcion('Renovación de licencia')">
+                            Inscribirme
+                        </button>
+                    </div>
+                </div>
+
+                <div id="runt" class="card servicio-card" onclick="abrirInfoServicio('runt')">
+                    <div>
+                        <h3>Inscripción RUNT</h3>
+                        <p>Registra o actualiza tus datos en el Registro Único Nacional de Tránsito sin complicaciones.</p>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="event.stopPropagation(); abrirInfoServicio('runt')">
+                            Ver información
+                        </button>
+                        <button type="button" class="boton" onclick="event.stopPropagation(); abrirInscripcion('Inscripción RUNT')">
+                            Inscribirme
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+        <!-- SERVICIOS 2 -->
+
+        <div id="servicios-2" class="grupo-servicios">
+            <span class="badge-grupo">Servicios 2</span>
+            <h2>Seguros y Valoración Médica</h2>
+            <p class="text-secondary mb-4">Haz clic en cualquier servicio para ver requisitos, información detallada e inscribirte.</p>
+
+            <div class="tarjetas">
+
+                <div id="soat" class="card servicio-card" onclick="abrirInfoServicio('soat')">
+                    <div>
+                        <h3>SOAT</h3>
+                        <p>Adquiere o renueva tu Seguro Obligatorio de Accidentes de Tránsito con respaldo oficial.</p>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="event.stopPropagation(); abrirInfoServicio('soat')">
+                            Ver información
+                        </button>
+                        <button type="button" class="boton" onclick="event.stopPropagation(); abrirInscripcion('SOAT')">
+                            Inscribirme
+                        </button>
+                    </div>
+                </div>
+
+                <div id="examenes" class="card servicio-card" onclick="abrirInfoServicio('examenes')">
+                    <div>
+                        <h3>Exámenes médicos</h3>
+                        <p>Programa tu certificado de aptitud física, mental y de coordinación motriz en CRC autorizado.</p>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button type="button" class="btn btn-outline-primary btn-sm" onclick="event.stopPropagation(); abrirInfoServicio('examenes')">
+                            Ver información
+                        </button>
+                        <button type="button" class="boton" onclick="event.stopPropagation(); abrirInscripcion('Exámenes médicos')">
+                            Inscribirme
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 DrivePro - Escuela de Conducción</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+    <script src="Bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

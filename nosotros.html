@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sobre Nosotros - DrivePro</title>
+
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+
+    <nav>
+        <h2>DrivePro</h2>
+        <div>
+            <button onclick="abrirModal()">Iniciar sesión</button>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <!-- Primer menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><h6 class="dropdown-header">Servicios 1</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#renovacion">Renovación de licencia</a></li>
+                            <li><a class="dropdown-item" href="productos.html#runt">Inscripción RUNT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header">Servicios 2</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#soat">SOAT</a></li>
+                            <li><a class="dropdown-item" href="productos.html#examenes">Exámenes médicos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="productos.html">Todos los servicios</a></li>
+                        </ul>
+                    </li>
+                    <!-- Segundo menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="cursos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Cursos y precios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cursos.html">Ver cursos y precios</a></li>
+                            <li><a class="dropdown-item" href="sitios.html">Sitios de interés</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="registro.html">Registro</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- ENCABEZADO SOBRE NOSOTROS -->
+
+    <section class="nosotros-hero">
+        <div class="container">
+            <h1>Sobre Nosotros</h1>
+            <p>
+                Somos DrivePro, un Centro de Enseñanza Automovilística comprometido con la
+                formación de conductores seguros, responsables y conscientes en cada vía.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- HISTORIA Y ESTADISTICAS -->
+
+    <main class="container my-5">
+
+        <div class="row align-items-center g-4 mb-5">
+            <div class="col-lg-6">
+                <span class="badge-grupo">Nuestra Historia</span>
+                <h2 class="fw-bold mb-3" style="color: #102a43;">Más que enseñar a manejar, formamos cultura vial</h2>
+                <p class="text-secondary">
+                    DrivePro nació con el propósito de transformar la enseñanza de la conducción en una
+                    experiencia cercana, estructurada y confiable. Desde nuestros inicios, hemos combinado
+                    vehículos de instrucción modernos, pistas seguras e instructores certificados.
+                </p>
+                <p class="text-secondary mb-0">
+                    Acompañamos a cada estudiante paso a paso, desde su inscripción en el RUNT y sus clases
+                    teóricas hasta su evaluación práctica final, garantizando confianza al volante.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <img src="img/nosotros-escuela.jpg" alt="Instructores y flota de vehículos de DrivePro" class="nosotros-imagen">
+            </div>
+        </div>
+
+        <div class="row g-3 mb-5">
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h3>+10 años</h3>
+                    <p class="mb-0 text-secondary">Formando conductores responsables</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h3>+5.000</h3>
+                    <p class="mb-0 text-secondary">Estudiantes certificados con éxito</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="stat-box">
+                    <h3>98%</h3>
+                    <p class="mb-0 text-secondary">Aprobación en exámenes de conducción</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- MISION Y VISION -->
+
+        <div class="row g-4 mb-5">
+            <div class="col-md-6">
+                <div class="nosotros-card">
+                    <span class="badge-grupo">Propósito</span>
+                    <h3>Nuestra Misión</h3>
+                    <p class="text-secondary mb-0">
+                        Formar conductores íntegros y responsables mediante una enseñanza teórica y práctica
+                        de alta calidad, fomentando el respeto por las normas de tránsito y la protección de
+                        la vida en las vías.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="nosotros-card">
+                    <span class="badge-grupo">Proyección</span>
+                    <h3>Nuestra Visión</h3>
+                    <p class="text-secondary mb-0">
+                        Consolidarnos como la escuela de conducción referente por su excelencia académica,
+                        innovación pedagógica, flota moderna y compromiso permanente con la seguridad vial
+                        del país.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- OBJETIVOS -->
+
+        <div class="text-center mb-4">
+            <span class="badge-grupo">Compromiso</span>
+            <h2 class="fw-bold" style="color: #102a43;">Nuestros Objetivos</h2>
+        </div>
+
+        <div class="row g-3 mb-5">
+            <div class="col-sm-6 col-lg-3">
+                <div class="objetivo-item">
+                    <span class="objetivo-num">1</span>
+                    <h5 class="fw-semibold" style="color: #102a43;">Normas de tránsito</h5>
+                    <p class="text-secondary small mb-0">Enseñar de forma clara y aplicada la señalización y reglamentación vial vigente.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="objetivo-item">
+                    <span class="objetivo-num">2</span>
+                    <h5 class="fw-semibold" style="color: #102a43;">Conducción segura</h5>
+                    <p class="text-secondary small mb-0">Preparar conductores capaces de anticipar riesgos y actuar con prudencia.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="objetivo-item">
+                    <span class="objetivo-num">3</span>
+                    <h5 class="fw-semibold" style="color: #102a43;">Seguridad vial</h5>
+                    <p class="text-secondary small mb-0">Promover el respeto mutuo entre peatones, ciclistas, motociclistas y automovilistas.</p>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-3">
+                <div class="objetivo-item">
+                    <span class="objetivo-num">4</span>
+                    <h5 class="fw-semibold" style="color: #102a43;">Formación integral</h5>
+                    <p class="text-secondary small mb-0">Brindar acompañamiento teórico, práctico y administrativo de principio a fin.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center p-4 bg-white rounded-3 shadow-sm">
+            <h4 class="fw-bold mb-2" style="color: #102a43;">¿Listo para dar el primer paso hacia tu licencia?</h4>
+            <p class="text-secondary mb-3">Conoce nuestros planes o inscríbete directamente en el programa que necesites.</p>
+            <a href="cursos.html" class="boton">Ver cursos y precios</a>
+            <button type="button" class="btn btn-outline-primary ms-2" onclick="abrirInscripcion('Curso de Automóvil (Categoría B1)')">
+                Inscribirme en un curso
+            </button>
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 DrivePro - Escuela de Conducción</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+    <script src="Bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

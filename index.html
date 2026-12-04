@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DrivePro - Escuela de Conducción</title>
+
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css">
+    <link type="text/css" rel="stylesheet" href="Materialize/css/materialize.min.css"  media="screen,projection"/>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+
+    <nav>
+        <h2>DrivePro</h2>
+        <div>
+            <button onclick="abrirModal()">Iniciar sesión</button>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand active" aria-current="page" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+                    <!-- Primer menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><h6 class="dropdown-header">Servicios 1</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#renovacion">Renovación de licencia</a></li>
+                            <li><a class="dropdown-item" href="productos.html#runt">Inscripción RUNT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header">Servicios 2</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#soat">SOAT</a></li>
+                            <li><a class="dropdown-item" href="productos.html#examenes">Exámenes médicos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="productos.html">Todos los servicios</a></li>
+                        </ul>
+                    </li>
+                    <!-- Segundo menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="cursos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Cursos y precios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cursos.html">Ver cursos y precios</a></li>
+                            <li><a class="dropdown-item" href="sitios.html">Sitios de interés</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="registro.html">Registro</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- PRESENTACION -->
+
+    <section class="principal">
+
+        <h1>Aprende a conducir con nosotros</h1>
+
+        <p>
+            En DrivePro te enseñamos a conducir de manera segura,
+            responsable y profesional.
+        </p>
+
+        <a href="productos.html" class="boton">
+            Conoce nuestros cursos
+        </a>
+
+        <button type="button" class="btn btn-outline-light ms-2" data-bs-toggle="modal" data-bs-target="#modalReserva">
+            Agendar clase de prueba
+        </button>
+
+    </section>
+
+
+    <!-- CARRUSEL BOOTSTRAP -->
+
+    <section class="contenedor">
+
+        <h2>Conoce nuestra formación vial</h2>
+
+        <div id="carouselExampleCaptions" class="carousel slide carrusel-escuela" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/carrusel-carro.jpg" class="d-block w-100" alt="Clases prácticas de automóvil en DrivePro">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Clases prácticas en automóvil</h5>
+                        <p>Vehículos modernos con doble comando e instructores certificados.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrusel-moto.jpg" class="d-block w-100" alt="Entrenamiento práctico de motocicleta en pista">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Entrenamiento para motociclistas</h5>
+                        <p>Aprende equilibrio, frenado seguro y maniobras en pista cerrada y vía.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/carrusel-teoria.jpg" class="d-block w-100" alt="Aula de clases teóricas de normas de tránsito">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Educación teórica y seguridad vial</h5>
+                        <p>Domina las señales y normas de tránsito para obtener tu licencia.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- TARJETA DESTACADA MATERIALIZE -->
+
+    <section class="contenedor seccion-destacada">
+
+        <h2>Curso destacado</h2>
+
+        <div class="row">
+            <div class="col s12 m7">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="img/curso-destacado.jpg" alt="Vehículo de prácticas para curso de conducción Categoría B1">
+                        <span class="card-title">Licencia Categoría B1 - Automóvil</span>
+                    </div>
+                    <div class="card-content">
+                        <p>
+                            Aprende a conducir automóvil particular desde cero con horarios flexibles.
+                            Incluye 25 horas de formación teórica, 20 horas prácticas en vía y acompañamiento
+                            en tu proceso de certificación.
+                        </p>
+                    </div>
+                    <div class="card-action">
+                        <a href="productos.html">Ver todos los cursos</a>
+                        <a href="#" onclick="abrirInscripcion('Curso de Automóvil (Categoría B1)'); return false;">Inscribirme</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- MODAL BOOTSTRAP - AGENDAR CLASE DE PRUEBA -->
+
+    <div class="modal fade" id="modalReserva" tabindex="-1" aria-labelledby="modalReservaLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalReservaLabel">Agenda tu clase de valoración</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="formReserva" onsubmit="agendarClase(event)">
+                        <div class="mb-3">
+                            <label for="nombreReserva" class="form-label">Nombre completo</label>
+                            <input type="text" class="form-control" id="nombreReserva" placeholder="Ej. Laura Martínez" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="telefonoReserva" class="form-label">Teléfono de contacto</label>
+                            <input type="tel" class="form-control" id="telefonoReserva" placeholder="Ej. 300 123 4567" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="categoriaReserva" class="form-label">Curso de interés</label>
+                            <select id="categoriaReserva" class="browser-default form-select" required>
+                                <option value="">Selecciona una categoría</option>
+                                <option value="B1">Automóvil particular (Categoría B1)</option>
+                                <option value="A2">Motocicleta (Categoría A2)</option>
+                                <option value="C1">Servicio público (Categoría C1)</option>
+                                <option value="defensiva">Conducción defensiva</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="submit" form="formReserva" class="btn btn-primary">Solicitar clase</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+
+    <!-- MODAL DE INICIO DE SESION -->
+
+    <div id="modal" class="modal hidden">
+
+        <div class="modal-contenido">
+
+            <h2>Iniciar sesión</h2>
+
+            <form onsubmit="iniciarSesion(event)">
+
+                <label>Usuario:</label>
+                <input type="text" id="usuario" required>
+
+                <label>Contraseña:</label>
+                <input type="password" id="contrasena" required>
+
+                <button type="submit">Ingresar</button>
+
+            </form>
+
+            <p>
+                ¿No tienes cuenta?
+                <a href="registro.html">Registrarse</a>
+            </p>
+
+            <button onclick="cerrarModal()">Cerrar</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- TABLA DE ALUMNOS -->
+
+    <section id="tablaAlumnos" class="contenedor hidden">
+
+        <h2>Listado de alumnos</h2>
+
+        <table>
+
+            <tr>
+                <th>Nombre</th>
+                <th>Documento</th>
+                <th>Curso</th>
+            </tr>
+
+            <tr>
+                <td>Juan Pérez</td>
+                <td>123456789</td>
+                <td>Carro</td>
+            </tr>
+
+            <tr>
+                <td>María Gómez</td>
+                <td>987654321</td>
+                <td>Moto</td>
+            </tr>
+
+        </table>
+
+        <br>
+
+        <a href="registro.html" class="boton">
+            Registrar alumno
+        </a>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 DrivePro - Escuela de Conducción</p>
+    </footer>
+
+
+    <script src="js/funciones.js"></script>
+    
+    <script src="Bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="Materialize/js/materialize.min.js"></script>
+
+
+</body>
+</html>

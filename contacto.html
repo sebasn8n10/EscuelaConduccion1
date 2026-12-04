@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - DrivePro</title>
+
+    <link rel="stylesheet" href="Bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- BARRA DE NAVEGACION -->
+
+    <nav>
+        <h2>DrivePro</h2>
+        <div>
+            <button onclick="abrirModal()">Iniciar sesión</button>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Inicio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Sobre Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                    </li>
+                    <!-- Primer menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Servicios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><h6 class="dropdown-header">Servicios 1</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#renovacion">Renovación de licencia</a></li>
+                            <li><a class="dropdown-item" href="productos.html#runt">Inscripción RUNT</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><h6 class="dropdown-header">Servicios 2</h6></li>
+                            <li><a class="dropdown-item" href="productos.html#soat">SOAT</a></li>
+                            <li><a class="dropdown-item" href="productos.html#examenes">Exámenes médicos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="productos.html">Todos los servicios</a></li>
+                        </ul>
+                    </li>
+                    <!-- Segundo menú desplegable -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="cursos.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Cursos y precios
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="cursos.html">Ver cursos y precios</a></li>
+                            <li><a class="dropdown-item" href="sitios.html">Sitios de interés</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="registro.html">Registro</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <section class="contenedor">
+
+        <h1>Contáctanos</h1>
+
+        <p>Déjanos tus datos y nos comunicaremos contigo.</p>
+
+        <form onsubmit="enviarContacto(event)">
+
+            <label>Nombre completo:</label>
+            <input type="text" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" required>
+
+            <label>Teléfono:</label>
+            <input type="tel" required>
+
+            <label>Mensaje:</label>
+            <textarea rows="5" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 DrivePro - Escuela de Conducción</p>
+    </footer>
+
+
+    <script src="js/funciones.js"></script>
+    <script src="Bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
